@@ -1,112 +1,69 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Pablo+Seijo!;" />
-</h1>
+# Pablo Seijo
 
-<h3 align="center">Computer engineer from Galicia, Spain</h3>
+**Computer engineer working on computer vision and applied AI** · Galicia, Spain
 
-<br/>
+I build systems end to end: from the model to the desktop app, the instrument or the robot that uses it.
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo_Seijo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-seijo-7055141b0/)
+[![Tinteiro](https://img.shields.io/badge/Tinteiro-Download-1E66F5?style=flat-square)](https://github.com/pabloseijo/tinteiro/releases/latest)
+![Open to remote](https://img.shields.io/badge/Open_to-100%25_remote_roles-2EA043?style=flat-square)
 
-🎓 Computer Engineering graduate from **[Universidade de Santiago de Compostela](https://www.usc.gal/en)**
+- **Studying** the Master's in Computer Vision (MUVA — USC · UDC · UVigo)
+- **Graduated** in Computer Engineering from the [Universidade de Santiago de Compostela](https://www.usc.gal/en)
+- **Researching** event-based vision and deep learning for remote sensing
+- **Building** an open autonomous lawnmower robot (ROS 2, RTK) with my grandfather
+- **Speaking** Galician, Spanish and English
 
-🔬 I work on **event-based vision**, **deep learning for remote sensing** and **LLMs talking to real hardware** — and I self-host everything I build
+---
 
-💬 Ask me about **computer vision, event cameras, PyTorch, LiDAR, local LLMs, Docker or anything [here](https://github.com/pabloseijo/pabloseijo/issues)**
+## Tinteiro — a local-first LaTeX studio
 
-🌍 Open to **100% remote** roles in computer vision and AI engineering
+<a href="https://github.com/pabloseijo/tinteiro">
+  <img src="https://raw.githubusercontent.com/pabloseijo/tinteiro/main/website/static/img/readme/tinteiro-demo.gif" alt="Tinteiro demo: write LaTeX, compile, jump with SyncTeX and share with end-to-end encryption" width="800" />
+</a>
 
-⚡ Fun fact **The longest break Oda took from One Piece was 4 weeks.**
+An open-source desktop editor for Windows, macOS and Linux: Source and Visual modes, built-in PDF preview with SyncTeX, end-to-end encrypted collaboration, one-click updates. No account, no telemetry, no compile-time limits.
 
-</div>
+`Rust` `Tauri 2` `Svelte 5` `TypeScript` `CodeMirror 6`
 
-<div align="center">
+**[Repository](https://github.com/pabloseijo/tinteiro)** · **[Download](https://github.com/pabloseijo/tinteiro/releases/latest)** · **[User guide](https://pabloseijo.github.io/tinteiro/)**
 
-  <a href="https://www.linkedin.com/in/pablo-seijo-7055141b0/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
+---
 
-</div>
+## Research and engineering
 
+### [Event-based temporal action detection](https://github.com/pabloseijo/event-penguins-optimization)
+Detecting penguin behaviour in Antarctic event-camera recordings. My thesis raised the reTAG baseline from **0.578 to 0.660 mAP without touching a network weight**, and found a bug in the original repository that affects its published results. A follow-up continuous detector on the frozen encoder reaches **0.778 mAP** (paper in preparation).
 
-<h2 align="center"> 🚀 Featured Projects: </h2>
+`Python` `PyTorch` `OpenCV`
 
-<h3 align="center"> Event-Based Temporal Action Detection </h3>
+### [Castros IA — finding Iron Age hillforts](https://github.com/pabloseijo/castros-ia-galicia)
+Geospatial pipeline over LiDAR, aerial orthophotos and Sentinel-2 that searches Galicia for unrecorded hillforts. Tested on a pre-registered held-out region in northern Portugal, where **1 in 3 reviewed candidates is a real hillfort**.
 
-<div align="center">
+`PyTorch` `GDAL` `rasterio` `QGIS`
 
-🎯 **Improved reTAG — the only published action detection system built on event-camera data — without touching a single network weight.**
-🛠️ **Tech Stack Used:** Python, PyTorch, OpenCV, NumPy
-📈 **Impact:** mAP **0.5780 → 0.6604 (+8.24 points)** through Soft-NMS, Test-Time Augmentation, temperature scaling and adaptive percentile thresholding. Also diagnosed a score inversion in the base network and found a bug in the original authors' repository that affects their published results.
-📄 **Follow-up (paper in preparation):** a continuous detector trained on the frozen encoder pushes it to **0.7776 mAP (+19.96 points)**, with **0.8422 under cross-validation with recording-disjoint folds**.
+### Hexylon — RF instruments in plain language
+Built with [Gsertel](https://www.gsertel.com): a local LLM operates RF measurement equipment from natural-language requests, with automated frequency sweeps. The [MCP server](https://github.com/pabloseijo/Hexylon-MCP) runs on the device and the [client](https://github.com/pabloseijo/Hexylon-LLM-Client) drives several instruments.
 
-🔗 Check it out here 👉 **[event-penguins-optimization](https://github.com/pabloseijo/event-penguins-optimization)**
+`FastAPI` `React` `Ollama` `MCP` `SCPI`
 
-</div>
+### [Medication Tracker](https://github.com/pabloseijo/Medication-Tracker)
+Medication schedule and adherence app, built in one week by a team of six. **First prize, development category**, [IMPACT-THON USC 2025](https://www.usc.gal/gl/xornal/novas/impact-thon-usc-premia-proxectos-innovadores).
 
-<h3 align="center"> Hexylon — Talking to RF Instruments in Plain Language </h3>
+`React Native` `TypeScript` `Python` `MongoDB`
 
-<div align="center">
+---
 
-🎯 **Built a system that lets engineers operate RF measurement equipment by just asking for it — no SCPI syntax required.** Developed in collaboration with **[Gsertel](https://www.gsertel.com)**.
-🛠️ **Tech Stack Used:** Python, FastAPI, React 19, Ollama (local LLM), MCP, SCPI over TCP
-📈 **Impact:** A local LLM pipeline drives a multi-instrument orchestrator that controls the **Hexylon RF meter** and an **R&S SGU100A generator**, with async tasks, automated frequency sweeps and a real-time web interface. The **MCP server runs inside the device itself**, acting as a strictly decoupled gateway between the instrument and the model — no business logic, just access.
+## Experience
 
-🔗 Check them out here 👉 **[Hexylon LLM Client](https://github.com/pabloseijo/Hexylon-LLM-Client)** · **[Hexylon MCP](https://github.com/pabloseijo/Hexylon-MCP)**
+- **Keltera Studio** — founder of a web development and digital marketing studio (2025 – 2026)
+- **Televés** — AI project
 
-</div>
+## Toolbox
 
-<h3 align="center"> Castros IA — Finding Iron Age Hillforts with Deep Learning </h3>
-
-<div align="center">
-
-🎯 **End-to-end geospatial ML pipeline that scans Galicia for undiscovered Iron Age hillforts hidden under vegetation.**
-🛠️ **Tech Stack Used:** Python, PyTorch, GDAL, rasterio, QGIS, LiDAR
-📈 **Impact:** Multi-source ingestion (LiDAR, PNOA orthophotos, Sentinel-2), weak labelling, segmentation networks and a QGIS review queue. Validated on a **pre-registered held-out region** — northern Portugal, frozen twelve days before the test set was ever opened: **F1 0.284**, and **1 in 3 reviewed candidates is a real hillfort**.
-
-🔗 Check it out here 👉 **[castros-ia-galicia](https://github.com/pabloseijo/castros-ia-galicia)**
-
-</div>
-
-<h3 align="center"> Medication Tracker </h3>
-
-<div align="center">
-
-🎯 **Built an app to help users manage and track their medication schedules effectively!**
-🛠️ **Tech Stack Used:** React Native, TypeScript, Python, MongoDB, Docker
-🏆 **Award:** **First prize, development category** at the first IMPACT-THON — Universidade de Santiago de Compostela, March 2025. Built in one week by a team of six. [Official announcement](https://www.usc.gal/gl/xornal/novas/impact-thon-usc-premia-proxectos-innovadores)
-📈 **Impact:** Improved treatment adherence, minimized medication errors, and delivered a clean, user-friendly interface.
-
-🔗 Check it out here 👉 **[Medication Tracker Repository](https://github.com/pabloseijo/Medication-Tracker)**
-
-</div>
-
-
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,java,ts,js,html,css,bash,latex,md" /><br>
-    <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,fastapi,react,angular,nodejs,mongodb,postgres" /><br>
-    <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,raspberrypi,vscode,pycharm,clion,obsidian" />
-<br/>
-
-
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/pabloseijo/pabloseijo/output/github-contribution-grid-snake.svg" />
-
-  <br/><br/><br/>
-</div>
-
-[![pabloseijo's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pabloseijo&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 align="center" src="https://github-readme-stats.vercel.app/api?username=pabloseijo&count_private=true&show_icons=true&theme=react&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabloseijo&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10" alt="top langs" />
-</div>
-
-<br/><br/>
+| | |
+| --- | --- |
+| **Languages** | Python · Rust · C / C++ · Java · TypeScript |
+| **Vision and ML** | PyTorch · OpenCV · scikit-learn · local LLMs |
+| **Apps** | Tauri · Svelte · React · FastAPI |
+| **Infrastructure** | Linux · Docker · CUDA · a self-hosted multi-node home lab |
