@@ -8,9 +8,9 @@ I build systems end to end: from the model to the desktop app, the instrument or
 [![Tinteiro](https://img.shields.io/badge/Tinteiro-Download-1E66F5?style=flat-square)](https://github.com/pabloseijo/tinteiro/releases/latest)
 ![Open to remote](https://img.shields.io/badge/Open_to-100%25_remote_roles-2EA043?style=flat-square)
 
-- **Studying** the Master's in Computer Vision (MUVA — USC · UDC · UVigo)
+- **Studying** the Master's in Autonomous Vehicles (MUVA, marine vehicles) at the Universidade da Coruña, in Ferrol
 - **Graduated** in Computer Engineering from the [Universidade de Santiago de Compostela](https://www.usc.gal/en)
-- **Researching** event-based vision and deep learning for remote sensing
+- **Researching** temporal action detection with event cameras
 - **Building** an open autonomous lawnmower robot (ROS 2, RTK) with my grandfather
 - **Speaking** Galician, Spanish and English
 
@@ -33,7 +33,7 @@ An open-source desktop editor for Windows, macOS and Linux: Source and Visual mo
 ## Research and engineering
 
 ### [Event-based temporal action detection](https://github.com/pabloseijo/event-penguins-optimization)
-Detecting penguin behaviour in Antarctic event-camera recordings. My thesis raised the reTAG baseline from **0.578 to 0.660 mAP without touching a network weight**, and found a bug in the original repository that affects its published results. A follow-up continuous detector on the frozen encoder reaches **0.778 mAP** (paper in preparation).
+Detecting penguin behaviour in Antarctic event-camera recordings. My thesis raised the reTAG baseline from **0.578 to 0.660 mAP without touching a network weight**, and found a bug in the original repository that affects its published results.
 
 `Python` `PyTorch` `OpenCV`
 
